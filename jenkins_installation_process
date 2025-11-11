@@ -1,0 +1,10 @@
+-------------------Jenkins installation ------------------------------
+
+1.launch a ec2 server 
+2.install java17-------------------------------------sudo yum install java-17-amazon-corretto.x86_64
+3.download Jenkins from internet---------------------sudo wget -O /etc/yum.repos.d/jenkins.repo https://pkg.jenkins.io/redhat-stable/jenkins.repo
+                                                     sudo rpm --import https://pkg.jenkins.io/redhat-stable/jenkins.io-2023.key
+4.install Jenkins -----------------------------------sudo yum install Jenkins -y
+5.enable Jenkins ------------------------------------sudo systemctl enable Jenkins 
+6.start jenkins--------------------------------------sudo systemctl start jenkins
+7.access Jenkins ------------------------------------(publicip of ec2 with 8080 port number example: <public-ip>:8080
